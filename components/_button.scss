@@ -1,0 +1,21 @@
+// _button.scss
+@use 'sass:color';
+@use '../abstracts/variables' as *;
+
+.btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+
+  &--featured {
+    background-color: $color-secondary;
+    color: $color-primary;
+
+    &:hover {
+      background-color: color.adjust($color-secondary, $lightness: -10%);
+    }
+  }
+}

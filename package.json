@@ -1,0 +1,16 @@
+{
+  "name": "atividade-11-02",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "sass-dev": "sass main.scss css/estilo.css --watch",
+    "sass-build": "sass main.scss css/estilo.css --style compressed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "sass": "^1.97.3"
+  }
+}

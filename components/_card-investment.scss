@@ -1,0 +1,27 @@
+@use '../abstracts/variables' as *;
+@use '../abstracts/mixins' as *;
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  @include card-shadow;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  }
+
+  &__title {
+    color: $color-primary;
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+  }
+
+  &__content {
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+}

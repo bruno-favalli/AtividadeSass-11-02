@@ -1,0 +1,14 @@
+// _grid.scss
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  
+  .grid-investments {
+    display: grid;
+    // Desafio: Mínimo 300px com auto-fit
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem 0;
+  }
